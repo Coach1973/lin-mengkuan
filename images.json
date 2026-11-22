@@ -1,0 +1,79 @@
+[
+  {
+    "id": "IMG-001",
+    "file": "images/img-001.webp",
+    "section": "專長｜企業節能 × 能源管理（大卡）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "An industrial factory interior in rural Taiwan seen at golden morning light: a manager figure seen from behind, in a white shirt with sleeves rolled up, standing beside a large electrical panel and steam pipes, holding a clipboard, looking at an analog energy gauge whose needle points to a lower, efficient zone; rooftop solar panels visible through high windows; soft glowing lines trace the energy flow from panels to machines. Warm, sunlit flat editorial illustration with soft risograph grain and a faint engineering grid-paper texture; palette limited to deep melon-rind green #1f4d2b, fresh leaf green #9cc25a, sunlight amber #e8a33a and cream paper #fbf6e9; clean shapes, gentle shadows, optimistic morning light; no text, no numbers, no logos, no watermark.",
+    "caption": "工廠裡的能源現場：管理者看著儀表、屋頂有太陽能板，表現節能與能源管理。",
+    "alt": "工廠現場的能源儀表與太陽能板，表現企業節能與能源管理"
+  },
+  {
+    "id": "IMG-002",
+    "file": "images/img-002.webp",
+    "section": "專長｜營運管理・SOP・人才培訓",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A bright hypermarket aisle before opening hours: neatly faced shelves of fresh produce and packaged goods, a small team of staff in matching aprons gathered around a standing whiteboard with a simple flowchart made only of arrows and boxes (no letters), a supervisor figure pointing to the next step; tidy floor markings guide the customer path. Warm, sunlit flat editorial illustration with soft risograph grain and a faint engineering grid-paper texture; palette limited to deep melon-rind green #1f4d2b, fresh leaf green #9cc25a, sunlight amber #e8a33a and cream paper #fbf6e9; clean shapes, gentle shadows, optimistic morning light; no text, no numbers, no logos, no watermark.",
+    "caption": "量販賣場開門前的晨會：整齊貨架、流程白板，表現營運管理與 SOP。",
+    "alt": "量販賣場開店前，團隊圍著流程白板晨會"
+  },
+  {
+    "id": "IMG-003",
+    "file": "images/img-003.webp",
+    "section": "專長｜創業輔導・新零售",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A consulting session at a wooden table in a sunlit small office: a seasoned advisor in a grey blazer and a young founder sit side by side, sticky notes and a hand-drawn path diagram of three connected circles (start, middle, goal) spread on the table, a laptop and a small potted plant; the path on paper visually continues out the window toward a rising sun. Warm, sunlit flat editorial illustration with soft risograph grain and a faint engineering grid-paper texture; palette limited to deep melon-rind green #1f4d2b, fresh leaf green #9cc25a, sunlight amber #e8a33a and cream paper #fbf6e9; clean shapes, gentle shadows, optimistic morning light; no text, no numbers, no logos, no watermark.",
+    "caption": "顧問與創業者一起把想法畫成路徑圖，表現創業輔導從 0 到 1。",
+    "alt": "創業顧問與年輕創業者在桌前討論路徑圖"
+  },
+  {
+    "id": "IMG-004",
+    "file": "images/img-004.webp",
+    "section": "學經歷｜上方重要時刻：工廠專案的起點",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A young project planner in safety helmet and work shirt reviewing large blueprint sheets on a site table at a vast stainless-steel petrochemical plant by the sea, tall pipes, steel tanks and gantries in the background, coastal wind and morning haze; the mood of the first job, earnest and curious. Depict as an illustration of a past moment, not a photo. Warm, sunlit flat editorial illustration with soft risograph grain and a faint engineering grid-paper texture; palette limited to deep melon-rind green #1f4d2b, fresh leaf green #9cc25a, sunlight amber #e8a33a and cream paper #fbf6e9; clean shapes, gentle shadows, optimistic morning light; no text, no numbers, no logos, no watermark.",
+    "caption": "職涯起點：在大型工廠專案現場看藍圖的年輕企劃。",
+    "alt": "年輕企劃人員在大型工廠專案現場攤開藍圖"
+  },
+  {
+    "id": "IMG-005",
+    "file": "images/img-005.webp",
+    "section": "學經歷｜上方重要時刻：量販賣場 16 年",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Inside a large hypermarket at dawn, a store manager walks the aisles with a tablet, checking stock levels; long rows of shelves recede in perspective, a few staff restocking fresh fruit and vegetables, warm overhead lights mixing with daylight from the entrance; conveys years of steady, disciplined operations. Depict as an illustration of a past moment, not a photo. Warm, sunlit flat editorial illustration with soft risograph grain and a faint engineering grid-paper texture; palette limited to deep melon-rind green #1f4d2b, fresh leaf green #9cc25a, sunlight amber #e8a33a and cream paper #fbf6e9; clean shapes, gentle shadows, optimistic morning light; no text, no numbers, no logos, no watermark.",
+    "caption": "在量販賣場走動巡店的經理，表現 16 年營運管理歷練。",
+    "alt": "量販賣場清晨，經理拿著平板巡視貨架"
+  },
+  {
+    "id": "IMG-006",
+    "file": "images/img-006.webp",
+    "section": "學經歷｜上方重要時刻：能源與農業並行的現在",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A split-world composition joined by one continuous horizon: on the left, a greenhouse net-house with round, striped green melon-like luffa gourds hanging from trellises under soft sunlight; on the right, a modern factory rooftop covered in solar panels and heat-recovery pipes; a single path runs from the greenhouse to the factory, suggesting one person connecting agriculture and energy management. Warm, sunlit flat editorial illustration with soft risograph grain and a faint engineering grid-paper texture; palette limited to deep melon-rind green #1f4d2b, fresh leaf green #9cc25a, sunlight amber #e8a33a and cream paper #fbf6e9; clean shapes, gentle shadows, optimistic morning light; no text, no numbers, no logos, no watermark.",
+    "caption": "瓜棚與屋頂太陽能工廠以一條路相連，表現農業與能源並行的現在。",
+    "alt": "網室瓜棚與裝著太陽能板的工廠，用一條路連在一起"
+  },
+  {
+    "id": "IMG-007",
+    "file": "images/img-007.webp",
+    "section": "聯絡與連結｜右側配圖",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A welcoming wide view of a rural Yunlin landscape at late afternoon: a row of arched greenhouses with hanging round green luffa gourds visible inside, a nearby workshop roof lined with solar panels, an open gate and a small wooden table with two chairs and two cups of tea waiting under a tree, inviting a conversation. Warm, sunlit flat editorial illustration with soft risograph grain and a faint engineering grid-paper texture; palette limited to deep melon-rind green #1f4d2b, fresh leaf green #9cc25a, sunlight amber #e8a33a and cream paper #fbf6e9; clean shapes, gentle shadows, optimistic morning light; no text, no numbers, no logos, no watermark.",
+    "caption": "雲林田間的溫室、太陽能屋頂與一張等人來聊的桌子，邀請合作。",
+    "alt": "溫室與太陽能屋頂旁，樹下擺著兩張椅子和茶"
+  }
+]

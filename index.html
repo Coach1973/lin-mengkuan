@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>林孟寬｜把現場的需求，變成可以執行的計畫</title>
+<meta name="description" content="林孟寬：沅泰科技有限公司總經理、青山永續農業生技營運長兼財務長、經濟部中小及新創企業署創業顧問。從大潤發 16 年營運管理，到種出可以生吃的水果絲瓜，再到企業節能與能源管理。">
+<meta property="og:title" content="林孟寬｜從賣場、瓜棚到能源現場">
+<meta property="og:description" content="把現場的需求，整理成可以執行的流程、指標與專案計畫。">
+<meta property="og:image" content="images/portrait.webp">
+<meta property="og:locale" content="zh_TW">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;900&family=Noto+Sans+TC:wght@400;500;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --paper:#fbf6e9; --paper-2:#f3ecd8; --ink:#1b2a1f; --ink-2:#44523f;
+  --rind:#1f4d2b; --rind-deep:#14321c; --leaf:#9cc25a; --sun:#e8a33a; --sun-deep:#b9731a;
+  --line:rgba(31,77,43,.16);
+  --serif:"Noto Serif TC",serif; --sans:"Noto Sans TC",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --wrap:1200px; --bar:76px;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(var(--bar) + 12px)}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 22px/1.75 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,p,li{text-wrap:pretty}
+h1,h2,h3{font-family:var(--serif);line-height:1.25;margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 32px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* grid paper — 工業工程的方格紙 */
+.grid-paper{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:40px 40px;background-position:-1px -1px}
+/* 水果絲瓜的瓜皮條紋 */
+.rind-band{height:46px;background:
+  repeating-linear-gradient(90deg,var(--rind) 0 34px,var(--leaf) 34px 42px,var(--rind) 42px 70px,#2f6b3c 70px 76px)}
+
+/* top bar */
+.bar{position:fixed;inset:0 0 auto 0;height:var(--bar);z-index:50;background:rgba(251,246,233,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .wrap{height:100%;display:flex;align-items:center;gap:28px}
+.brand{font:900 28px/1 var(--serif);text-decoration:none;color:var(--rind);letter-spacing:.06em;white-space:nowrap}
+.brand small{font:500 20px/1 var(--mono);color:var(--ink-2);letter-spacing:.04em;margin-left:10px}
+.nav{display:flex;gap:22px;margin-left:auto}
+.nav a{font-size:20px;text-decoration:none;color:var(--ink-2);padding:8px 2px;border-bottom:2px solid transparent}
+.nav a:hover{color:var(--rind);border-color:var(--sun)}
+.bar-cta{font:700 20px/1 var(--sans);text-decoration:none;background:var(--rind);color:#fff;padding:14px 20px;border-radius:999px;white-space:nowrap}
+.bar-cta:hover{background:var(--rind-deep)}
+
+/* hero */
+.hero{padding:calc(var(--bar) + 56px) 0 0;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.eyebrow{font:600 20px/1.4 var(--mono);letter-spacing:.08em;color:var(--sun-deep);margin:0 0 18px;display:flex;align-items:center;gap:14px}
+.eyebrow::before{content:"";width:44px;height:2px;background:var(--sun)}
+.hero h1{font-size:clamp(76px,10vw,148px);font-weight:900;letter-spacing:.04em;line-height:1;color:var(--rind)}
+.hero .roman{font:500 22px/1 var(--mono);letter-spacing:.32em;color:var(--ink-2);margin:18px 0 26px}
+.hero .pitch{font:600 clamp(28px,2.6vw,36px)/1.5 var(--serif);margin:0 0 30px;max-width:22em}
+.hero .pitch mark{background:linear-gradient(transparent 62%,rgba(232,163,58,.45) 62%);color:inherit}
+.titles{list-style:none;margin:0 0 34px;padding:0;border-top:1px solid var(--line)}
+.titles li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:21px}
+.titles b{font-weight:700}
+.titles span{color:var(--ink-2);text-align:right}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 21px/1 var(--sans);text-decoration:none;padding:18px 26px;border-radius:999px;border:2px solid var(--rind);min-height:60px}
+.btn.primary{background:var(--sun);border-color:var(--sun);color:var(--rind-deep)}
+.btn.primary:hover{background:#f0b453}
+.btn.ghost{color:var(--rind);background:transparent}
+.btn.ghost:hover{background:rgba(31,77,43,.07)}
+.btn svg{width:22px;height:22px;flex:none}
+
+.portrait{position:relative;margin:0}
+.portrait .frame{position:relative;border-radius:22px;overflow:hidden;background:#4b4c52;aspect-ratio:1/1;box-shadow:0 30px 60px -30px rgba(20,50,28,.45)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+/* 工程圖的尺寸標註，放在照片外框，不蓋臉 */
+.dim{position:absolute;left:-28px;top:0;bottom:0;width:2px;background:var(--rind)}
+.dim::before,.dim::after{content:"";position:absolute;left:-7px;width:16px;height:2px;background:var(--rind)}
+.dim::before{top:0}.dim::after{bottom:0}
+.portrait figcaption{display:flex;justify-content:space-between;gap:12px;margin-top:16px;font:500 20px/1.4 var(--mono);color:var(--ink-2)}
+.portrait figcaption b{color:var(--rind);font-family:var(--sans)}
+.hero .rind-band{margin-top:72px}
+
+/* readings ⑨ */
+.readings{background:var(--rind-deep);color:#f4efdf;padding:84px 0}
+.readings h2{font-size:clamp(34px,3.4vw,46px);color:#fff;max-width:20em}
+.readings .lead{color:#cfd8c3;margin:14px 0 44px;max-width:38em}
+.meters{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.meter{background:#0d2414;border:1px solid rgba(156,194,90,.35);border-radius:18px;padding:28px 28px 24px;position:relative}
+.meter .ctx{font:600 20px/1.3 var(--mono);color:var(--leaf);letter-spacing:.06em}
+.meter .val{display:flex;align-items:baseline;gap:10px;margin:18px 0 10px;color:var(--sun)}
+.meter .pre{font:600 64px/1 var(--mono)}
+.meter .unit{font:700 26px/1 var(--sans);color:#f4efdf}
+.meter p{margin:0;color:#d9e0cf;font-size:20px;line-height:1.6}
+.meter .src{display:block;margin-top:12px;color:#a9b89c;font-size:20px}
+.stat{display:inline-flex;font:600 84px/1 var(--mono);font-variant-numeric:tabular-nums}
+.stat-digit{height:1em;overflow:hidden;display:inline-block}
+.stat-reel{display:flex;flex-direction:column;transform:translateY(calc(var(--end) * -1em))}
+.stat-reel span{height:1em;line-height:1em}
+.stat[data-motion=ready] .stat-reel{transform:translateY(0);transition:none}
+.stat[data-motion=running] .stat-reel{transition:transform 1s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--stat)*70ms + var(--pos)*45ms)}
+
+/* section shell */
+section{scroll-margin-top:var(--bar)}
+.sec{padding:110px 0}
+.sec-head{display:grid;grid-template-columns:200px 1fr;gap:32px;margin-bottom:54px}
+.sec-no{font:600 20px/1.5 var(--mono);color:var(--sun-deep);letter-spacing:.06em;border-top:2px solid var(--sun);padding-top:12px}
+.sec-head h2{font-size:clamp(38px,4.4vw,60px);font-weight:900;color:var(--rind)}
+.sec-head p{margin:18px 0 0;color:var(--ink-2);max-width:36em}
+
+/* career */
+.moments{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-bottom:60px}
+.moments figure{margin:0}
+.moments .ph{border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:var(--paper-2)}
+.moments img{width:100%;height:100%;object-fit:cover}
+.moments figcaption{margin-top:12px;font-size:20px;line-height:1.5}
+.moments figcaption b{display:block;font:600 20px/1.4 var(--mono);color:var(--sun-deep)}
+.cols{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--rind)}
+.col{padding:26px 22px 10px;border-right:1px solid var(--line)}
+.col:last-child{border-right:0}
+.col h3{font-size:26px;color:var(--rind);margin-bottom:14px}
+.col ul{list-style:none;margin:0;padding:0}
+.col li{padding:14px 0;border-bottom:1px dashed var(--line);font-size:21px;line-height:1.55}
+.col li:last-child{border-bottom:0}
+.col li b{display:block;font-weight:700}
+.col li span{color:var(--ink-2);font-size:20px}
+
+/* expertise bento */
+.bento{display:grid;grid-template-columns:1.35fr 1fr 1fr;grid-template-rows:auto auto;gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:4/3;background:var(--paper-2);overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .tx{padding:22px 24px 26px}
+.card h3{font-size:27px;color:var(--rind)}
+.card p{margin:10px 0 0;color:var(--ink-2);font-size:20px;line-height:1.65}
+.card.big{grid-row:span 2}
+.card.big .ph{flex:1;aspect-ratio:auto;min-height:340px}
+.card.big h3{font-size:36px}
+.card.big p{font-size:22px}
+.card.big ul{margin:16px 0 0;padding-left:1.1em;font-size:21px}
+.card.big li{margin:6px 0}
+.tag{display:inline-block;font:600 20px/1 var(--mono);color:var(--sun-deep);margin-bottom:10px}
+
+/* method ring ⑱ */
+.method{margin-top:70px;display:grid;grid-template-columns:420px 1fr;gap:56px;align-items:center;background:var(--paper-2);border-radius:24px;padding:44px}
+.ring{width:100%;max-width:420px;aspect-ratio:1/1;position:relative}
+.ring svg{width:100%;height:100%}
+.ring path{fill:#fff;stroke:var(--rind);stroke-width:2;cursor:pointer;transition:fill .25s}
+.ring path.on{fill:var(--sun)}
+.ring path:focus-visible{outline:none;fill:var(--leaf)}
+.ring text{font:700 28px var(--serif);fill:var(--rind);pointer-events:none}
+.ring .hub{font:600 22px var(--mono);fill:var(--ink-2)}
+.m-card .k{font:600 20px/1 var(--mono);color:var(--sun-deep)}
+.m-card h3{font-size:40px;color:var(--rind);margin:10px 0 14px}
+.m-card p{margin:0;max-width:30em}
+.m-btns{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.m-btns button{font:700 20px/1 var(--sans);padding:14px 20px;border-radius:999px;border:2px solid var(--rind);background:#fff;color:var(--rind);cursor:pointer;min-height:52px}
+.m-btns button[aria-pressed=true]{background:var(--rind);color:#fff}
+.m-prog{height:3px;background:var(--line);margin-top:22px;overflow:hidden;border-radius:3px}
+.m-prog i{display:block;height:100%;background:var(--sun);transform-origin:left;animation:prog 4s linear}
+@keyframes prog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.method.manual .m-prog{visibility:hidden}
+
+/* story */
+.story{background:#fff}
+.story-top{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.story-top .ph{border-radius:20px;overflow:hidden;aspect-ratio:3/2;background:var(--paper-2)}
+.story-top .ph img{width:100%;height:100%;object-fit:cover}
+.story-top figcaption{font-size:20px;color:var(--ink-2);margin-top:10px}
+.story-top p{margin:0 0 20px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 0;padding:0;list-style:none}
+.facts li{font-size:20px;border:1px solid var(--rind);color:var(--rind);border-radius:999px;padding:6px 16px}
+.quote{margin:90px 0;text-align:center}
+.quote blockquote{margin:0 auto;max-width:18em;font:900 clamp(38px,4.6vw,64px)/1.35 var(--serif);color:var(--rind)}
+.quote blockquote::before{content:"「";color:var(--sun)}
+.quote blockquote::after{content:"」";color:var(--sun)}
+.quote cite{display:block;margin-top:20px;font:500 20px/1.5 var(--mono);font-style:normal;color:var(--ink-2)}
+.anecdote{display:grid;grid-template-columns:200px 1fr;gap:32px;background:var(--paper);border-radius:20px;padding:36px 40px;margin-bottom:80px}
+.anecdote .k{font:600 20px/1.5 var(--mono);color:var(--sun-deep)}
+.anecdote p{margin:0}
+.anecdote cite{display:block;font-style:normal;color:var(--ink-2);font-size:20px;margin-top:12px}
+.tl{position:relative;list-style:none;margin:0;padding:0 0 0 64px}
+.tl::before{content:"";position:absolute;left:22px;top:6px;bottom:6px;width:4px;background:repeating-linear-gradient(var(--rind) 0 18px,var(--leaf) 18px 24px)}
+.tl > li{position:relative;padding:0 0 46px}
+.tl > li::before{content:"";position:absolute;left:-52px;top:6px;width:24px;height:24px;border-radius:50%;background:var(--sun);border:4px solid #fff;box-shadow:0 0 0 2px var(--rind)}
+.tl time{font:600 20px/1.4 var(--mono);color:var(--sun-deep)}
+.tl h3{font-size:28px;color:var(--rind);margin:4px 0 6px}
+.tl p{margin:0;color:var(--ink-2);max-width:36em}
+.tl .tl-photo::before{display:none}
+.tl-photo .pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:820px}
+.tl-photo figure{margin:0}
+.tl-photo .ph{border-radius:14px;overflow:hidden;aspect-ratio:3/2;background:var(--paper-2)}
+.tl-photo img{width:100%;height:100%;object-fit:cover}
+.tl-photo figcaption{font-size:20px;color:var(--ink-2);margin-top:8px}
+.quote.small{margin:40px 0 0}
+.quote.small blockquote{font-size:clamp(28px,3vw,40px);max-width:24em}
+
+/* media */
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:18px 0;margin-bottom:48px;background:var(--paper-2)}
+.marquee-track{display:flex;width:max-content;animation:mq 18s linear infinite;animation-play-state:paused}
+.marquee.run .marquee-track{animation-play-state:running}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee span{font:900 34px/1 var(--serif);color:var(--rind);padding:0 34px;white-space:nowrap}
+.marquee span::after{content:"";display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--sun);margin-left:68px;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+.featured{display:grid;grid-template-columns:1.2fr 1fr;gap:0;background:var(--rind);color:#fff;border-radius:22px;overflow:hidden;text-decoration:none;margin-bottom:36px}
+.featured .ph{aspect-ratio:3/2;background:#2a5a36}
+.featured img{width:100%;height:100%;object-fit:cover}
+.featured .tx{padding:40px}
+.featured .meta{font:600 20px/1.5 var(--mono);color:var(--leaf)}
+.featured h3{font-size:34px;margin:14px 0;color:#fff}
+.featured p{margin:0;color:#dfe7d6}
+.featured .go{display:inline-block;margin-top:22px;font-weight:700;color:var(--sun);border-bottom:2px solid var(--sun)}
+.featured:hover .go{color:#ffc76c}
+.filters{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:28px}
+.filters button,.share{font:700 20px/1 var(--sans);padding:14px 20px;border-radius:999px;border:2px solid var(--rind);background:#fff;color:var(--rind);cursor:pointer;min-height:52px}
+.filters button[aria-pressed=true]{background:var(--rind);color:#fff}
+.share{margin-left:auto;border-color:var(--sun-deep);color:var(--sun-deep)}
+.share-msg{font-size:20px;color:var(--sun-deep);min-width:6em}
+.mwall{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.mcard{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .2s}
+.mcard:hover{transform:translateY(-3px)}
+.mcard[hidden]{display:none}
+.mcard .ph{aspect-ratio:16/10;background:var(--paper-2);overflow:hidden}
+.mcard img{width:100%;height:100%;object-fit:cover}
+.mcard .tx{padding:20px 22px 24px}
+.mcard .meta{display:flex;justify-content:space-between;gap:10px;font:600 20px/1.4 var(--mono);color:var(--sun-deep)}
+.mcard .cat{color:var(--rind);border:1px solid var(--rind);border-radius:999px;padding:0 10px;font-family:var(--sans);font-weight:500}
+.mcard h3{font-size:24px;color:var(--ink);margin:10px 0 8px;line-height:1.45}
+.mcard p{margin:0;color:var(--ink-2);font-size:20px;line-height:1.6}
+.mcard b.src{display:block;font-size:20px;color:var(--rind);margin-top:10px}
+
+/* contact */
+.contact{background:var(--rind);color:#fff}
+.contact .sec-head h2{color:#fff}
+.contact .sec-head p{color:#d7e0cc}
+.contact .sec-no{color:var(--sun);border-color:var(--sun)}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:stretch}
+.c-list{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.25)}
+.c-list li{border-bottom:1px solid rgba(255,255,255,.25)}
+.c-list a,.c-list div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:22px 4px;text-decoration:none;align-items:center}
+.c-list a:hover{background:rgba(255,255,255,.06)}
+.c-list .k{font:600 20px/1.4 var(--mono);color:var(--leaf)}
+.c-list .v{font-size:24px;font-weight:700;word-break:break-all}
+.c-list .v small{display:block;font-size:20px;font-weight:400;color:#d7e0cc}
+.c-ph{border-radius:22px;overflow:hidden;background:#2a5a36;min-height:320px}
+.c-ph img{width:100%;height:100%;object-fit:cover}
+.c-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.contact .btn.ghost{color:#fff;border-color:#fff}
+
+/* footer */
+footer{background:#0d2414;color:#e7ecdf;padding:48px 0 56px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+footer li{font-size:20px}
+footer a{color:#ffd28a;text-underline-offset:4px}
+
+/* dots ⑲ */
+.dots{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:40;display:flex;flex-direction:column;gap:12px}
+.dots a{display:block;width:8px;height:8px;border-radius:8px;background:rgba(31,77,43,.35);position:relative;transition:height .2s,background .2s}
+.dots a.on{height:22px;background:var(--sun)}
+.dots a span{position:absolute;right:22px;top:50%;transform:translateY(-50%);white-space:nowrap;background:var(--rind);color:#fff;font-size:20px;padding:6px 12px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .15s}
+.dots a:hover span,.dots a:focus-visible span{opacity:1}
+.totop{position:fixed;right:22px;bottom:22px;z-index:45;font:700 20px/1 var(--sans);background:var(--rind);color:#fff;border:0;border-radius:999px;padding:14px 18px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s}
+.totop.show{opacity:1;pointer-events:auto}
+
+/* ⑪ text rise — 只有 JS 跑起來才先藏 */
+/* 預設就看得到；進畫面時才播一次升起 */
+.js .rise.in{animation:riseIn .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes riseIn{from{opacity:0;clip-path:inset(0 0 100% 0);transform:translateY(28px)}to{opacity:1;clip-path:inset(0 0 -10% 0);transform:none}}
+/* ⑭ 防跳版 */
+.fade{opacity:0;transition:opacity .5s}
+.fade.loaded{opacity:1}
+.no-js .fade{opacity:1}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .fade{opacity:1}
+}
+
+@media (max-width:1100px){
+  .nav{display:none}
+  .bar-cta{margin-left:auto}
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .portrait{max-width:560px}
+  .meters{grid-template-columns:1fr}
+  .moments{grid-template-columns:repeat(2,1fr)}
+  .cols{grid-template-columns:1fr 1fr}
+  .col:nth-child(2){border-right:0}
+  .bento{grid-template-columns:1fr 1fr}
+  .card.big{grid-column:span 2;grid-row:auto}
+  .method{grid-template-columns:1fr;padding:32px}
+  .ring{margin:0 auto;max-width:360px}
+  .story-top{grid-template-columns:1fr}
+  .featured{grid-template-columns:1fr}
+  .mwall{grid-template-columns:1fr 1fr}
+  .c-grid{grid-template-columns:1fr}
+}
+@media (max-width:900px){ .dots{display:none} }
+@media (max-width:640px){
+  :root{--bar:68px}
+  .wrap{padding:0 20px}
+  .brand small{display:none}
+  .bar-cta{padding:12px 16px}
+  .hero{padding-top:calc(var(--bar) + 34px)}
+  .hero .roman{letter-spacing:.2em}
+  .titles li{flex-direction:column;gap:2px}
+  .titles span{text-align:left}
+  .btn{width:100%;justify-content:center}
+  .dim{display:none}
+  .portrait figcaption{flex-direction:column}
+  .sec{padding:80px 0}
+  .sec-head{grid-template-columns:1fr;gap:14px}
+  .moments{grid-template-columns:1fr}
+  .cols{grid-template-columns:1fr}
+  .col{border-right:0;border-bottom:1px solid var(--line);padding:22px 0 8px}
+  .bento{grid-template-columns:1fr}
+  .card.big{grid-column:auto}
+  .method{padding:24px}
+  .meter .pre{font-size:52px}.stat{font-size:68px}
+  .anecdote{grid-template-columns:1fr;padding:28px 24px;gap:10px}
+  .tl{padding-left:48px}
+  .tl::before{left:14px}
+  .tl > li::before{left:-44px}
+  .tl-photo .pair{grid-template-columns:1fr}
+  .featured .tx{padding:28px 24px}
+  .mwall{grid-template-columns:1fr}
+  .share{margin-left:0}
+  .c-list a,.c-list div{grid-template-columns:1fr;gap:4px}
+  .marquee span{font-size:28px}
+}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" id="brandTop" href="#">林孟寬<small>LIN MENG-KUAN</small></a>
+    <nav class="nav" aria-label="段落">
+      <a href="#career">學經歷</a>
+      <a href="#expertise">專長</a>
+      <a href="#story">水果絲瓜</a>
+      <a href="#media">媒體報導</a>
+    </nav>
+    <a class="bar-cta" href="#contact">聯絡合作</a>
+  </div>
+</header>
+
+<main>
+<!-- 1 開場 -->
+<section class="hero grid-paper" id="top" data-nav="開場">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">賣場・瓜棚・能源現場</p>
+      <h1>林孟寬</h1>
+      <p class="roman">LIN MENG-KUAN</p>
+      <p class="pitch">把<mark>現場的需求</mark>，<br>整理成可以執行的流程、指標與專案計畫。</p>
+      <ul class="titles">
+        <li><b>沅泰科技有限公司</b><span>總經理</span></li>
+        <li><b>青山永續農業生技股份有限公司</b><span>營運長兼財務長</span></li>
+        <li><b>經濟部中小及新創企業署</b><span>創業顧問</span></li>
+      </ul>
+      <div class="btns">
+        <a class="btn primary" href="mailto:b89238s@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>寫信給林孟寬</a>
+        <a class="btn ghost" href="tel:0936311057"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>0936-311-057</a>
+        <a class="btn ghost" href="https://www.owlting.com/market/items/19263" target="_blank" rel="noopener">小紅蕃農場商店</a>
+      </div>
+    </div>
+    <figure class="portrait">
+      <span class="dim" aria-hidden="true"></span>
+      <div class="frame"><img src="images/portrait.webp" width="1000" height="998" alt="林孟寬，穿深灰色西裝、雙手交叉的形象照"></div>
+      <figcaption><b>林孟寬</b><span>工業工程背景・營運管理・能源管理</span></figcaption>
+    </figure>
+  </div>
+  <div class="rind-band" aria-hidden="true"></div>
+</section>
+
+<!-- 2 重點數字 -->
+<section class="readings" data-nav="重點數字" aria-labelledby="h-read">
+  <div class="wrap">
+    <h2 id="h-read" class="rise">三個現場，三個讀數</h2>
+    <p class="lead">他習慣用數字講現場。這三個數字，各自來自他走過的一個現場。</p>
+    <div class="meters">
+      <div class="meter">
+        <div class="ctx">現場 01 ／ 量販賣場</div>
+        <div class="val"><span class="stat" data-n="16" style="--stat:0"></span><span class="unit">年</span></div>
+        <p>在大潤發從基層幹部做到經理，負責營運管理、儲訓主管招募培訓與 SOP 制定。</p>
+        <span class="src">出處：林孟寬個人簡歷</span>
+      </div>
+      <div class="meter">
+        <div class="ctx">現場 02 ／ 網室瓜棚</div>
+        <div class="val"><span class="pre">3～</span><span class="stat" data-n="4" style="--stat:1"></span><span class="unit">年</span></div>
+        <p>不斷混種、試種，才種出可以生吃的水果絲瓜，掌握網室栽培與蜜蜂授粉的訣竅。</p>
+        <span class="src">出處：人間福報 2022-04-01、農傳媒</span>
+      </div>
+      <div class="meter">
+        <div class="ctx">現場 03 ／ 餐桌</div>
+        <div class="val"><span class="stat" data-n="11" style="--stat:2"></span><span class="unit">度</span></div>
+        <p>水果絲瓜的甜度。削皮切塊就能做沙拉，久煮也不會變黑。</p>
+        <span class="src">出處：人間福報 2022-04-01</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 學經歷 -->
+<section class="sec" id="career" data-nav="學經歷">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-no">01 ／ 學經歷</div>
+      <div>
+        <h2 class="rise">從工廠、賣場，到瓜棚與能源現場</h2>
+        <p>工業工程與管理出身，做過工廠專案、電子零組件業務、農業科技、量販營運。每一段都留下一種現場能力，最後回到同一件事：讓現場跑得順。</p>
+      </div>
+    </div>
+
+    <div class="moments">
+      <figure>
+        <div class="ph"><img class="fade" data-slot="IMG-004" src="images/img-004.webp" width="800" height="600" loading="lazy" decoding="async" alt="工廠專案企劃的年代：齒輪與管線構成的工業場景"></div>
+        <figcaption><b>起點</b>彰源不銹鋼企劃專員，負責台塑麥寮廠專案</figcaption>
+      </figure>
+      <figure>
+        <div class="ph"><img class="fade" data-slot="IMG-005" src="images/img-005.webp" width="800" height="600" loading="lazy" decoding="async" alt="量販賣場營運管理的 16 年"></div>
+        <figcaption><b>16 年</b>大潤發，從基層幹部到經理</figcaption>
+      </figure>
+      <figure>
+        <div class="ph"><img class="fade" src="images/farm-greenhouse.webp" width="483" height="570" loading="lazy" decoding="async" alt="林孟寬在溫室裡，雙手各拿一顆水果絲瓜" style="object-position:50% 15%"></div>
+        <figcaption><b>轉身</b>回到雲林莿桐種出水果絲瓜（三立《草地狀元》畫面）</figcaption>
+      </figure>
+      <figure>
+        <div class="ph"><img class="fade" data-slot="IMG-006" src="images/img-006.webp" width="800" height="600" loading="lazy" decoding="async" alt="陽光與水果絲瓜：能源與農業並行的現在"></div>
+        <figcaption><b>現在</b>企業節能、能源管理與農業生技營運</figcaption>
+      </figure>
+    </div>
+
+    <div class="cols">
+      <div class="col">
+        <h3>現職</h3>
+        <ul>
+          <li><b>沅泰科技有限公司</b><span>總經理｜企業節能與能源管理</span></li>
+          <li><b>青山永續農業生技股份有限公司</b><span>營運長兼財務長｜農業生技的營運與財務</span></li>
+          <li><b>宸田有限公司</b><span>策略長</span></li>
+          <li><b>經濟部中小及新創企業署</b><span>創業顧問｜陪創業者把想法變成可執行的計畫</span></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3>經歷</h3>
+        <ul>
+          <li><b>大潤發｜16 年</b><span>基層幹部至經理；營運管理、儲訓主管招募培訓、SOP 制定</span></li>
+          <li><b>聯利農業科技</b><span>專案業務經理；產品策略、通路及人員訓練</span></li>
+          <li><b>普詮電子</b><span>業務主任；電子零組件客戶管理與新通路開發</span></li>
+          <li><b>彰源不銹鋼</b><span>企劃專員；負責台塑麥寮廠專案</span></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3>學歷</h3>
+        <ul>
+          <li><b>修平科技大學</b><span>工業工程與管理系</span></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3>專業資格</h3>
+        <ul>
+          <li><b>中小企業處創業輔導顧問</b></li>
+          <li><b>農糧署產銷履歷輔導員</b></li>
+          <li><b>新零售創業顧問師</b></li>
+          <li><b>BAC 國際品牌經紀人</b><span>中華民國商業總會品牌加速服務中心</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 專長 -->
+<section class="sec grid-paper" id="expertise" data-nav="專長" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-no">02 ／ 專長</div>
+      <div>
+        <h2 class="rise">工廠的用電，和瓜棚的產量，是同一種題目</h2>
+        <p>不管是賣場、瓜棚還是工廠，他的做法都一樣：先看現場，再把看到的整理成流程、指標和計畫。</p>
+      </div>
+    </div>
+
+    <div class="bento">
+      <article class="card big">
+        <div class="ph"><img class="fade" data-slot="IMG-001" src="images/img-001.webp" width="800" height="600" loading="lazy" decoding="async" alt="企業節能與能源管理：儀表與能量流動"></div>
+        <div class="tx">
+          <span class="tag">沅泰科技 ／ 總經理</span>
+          <h3>企業節能 × 能源管理</h3>
+          <p>把工廠的用電、熱能與設備狀況，整理成看得懂、管得到的指標與專案計畫。</p>
+          <ul>
+            <li>先到現場看用能狀況，不只看帳單</li>
+            <li>把節能做法寫成可以照表執行的流程</li>
+            <li>用指標追蹤成效，連回營運決策</li>
+          </ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph"><img class="fade" src="images/net-house.webp" width="580" height="411" loading="lazy" decoding="async" alt="水果絲瓜的網室瓜棚，日光從棚頂透下"></div>
+        <div class="tx"><span class="tag">青山永續農業生技</span><h3>農業生技營運與財務</h3><p>擔任營運長兼財務長，把種植經驗帶進公司的營運與財務管理。</p></div>
+      </article>
+      <article class="card">
+        <div class="ph"><img class="fade" data-slot="IMG-002" src="images/img-002.webp" width="800" height="600" loading="lazy" decoding="async" alt="營運管理：整齊的貨架格位與流程"></div>
+        <div class="tx"><span class="tag">大潤發 16 年</span><h3>營運管理・SOP・人才培訓</h3><p>量販現場練出來的營運節奏、標準作業流程，以及儲訓主管的招募與培訓。</p></div>
+      </article>
+      <article class="card">
+        <div class="ph"><img class="fade" data-slot="IMG-003" src="images/img-003.webp" width="800" height="600" loading="lazy" decoding="async" alt="創業輔導：從零到一的路徑"></div>
+        <div class="tx"><span class="tag">中小及新創企業署</span><h3>創業輔導・新零售</h3><p>創業顧問、新零售創業顧問師，陪創業者把想法整理成商業模式與營運計畫。</p></div>
+      </article>
+      <article class="card">
+        <div class="ph"><img class="fade" src="images/product.webp" width="640" height="480" loading="lazy" decoding="async" alt="小紅蕃農場的水果絲瓜，剖開的瓜肉與綁著品牌綁帶的整顆絲瓜"></div>
+        <div class="tx"><span class="tag">產銷履歷・品牌經紀</span><h3>農產品牌與通路</h3><p>農糧署產銷履歷輔導員、BAC 國際品牌經紀人；自己的水果絲瓜就主打中高價位市場，做出品牌區隔。</p></div>
+      </article>
+    </div>
+
+    <div class="method" id="method">
+      <div class="ring">
+        <svg viewBox="0 0 400 400" role="group" aria-label="林孟寬的四步工作法">
+          <path data-i="0" tabindex="0" aria-label="看現場" d="M200 20 A180 180 0 0 1 380 200 L280 200 A80 80 0 0 0 200 120 Z"/>
+          <path data-i="1" tabindex="0" aria-label="整流程" d="M380 200 A180 180 0 0 1 200 380 L200 280 A80 80 0 0 0 280 200 Z"/>
+          <path data-i="2" tabindex="0" aria-label="訂指標" d="M200 380 A180 180 0 0 1 20 200 L120 200 A80 80 0 0 0 200 280 Z"/>
+          <path data-i="3" tabindex="0" aria-label="成計畫" d="M20 200 A180 180 0 0 1 200 20 L200 120 A80 80 0 0 0 120 200 Z"/>
+          <text x="290" y="122" text-anchor="middle">看現場</text>
+          <text x="290" y="298" text-anchor="middle">整流程</text>
+          <text x="110" y="298" text-anchor="middle">訂指標</text>
+          <text x="110" y="122" text-anchor="middle">成計畫</text>
+          <text class="hub" x="200" y="208" text-anchor="middle">現場</text>
+        </svg>
+      </div>
+      <div class="m-card" aria-live="polite">
+        <div class="k" id="mK">STEP 01</div>
+        <h3 id="mT">看現場</h3>
+        <p id="mD">到第一線看真實狀況：賣場的動線、瓜棚的日照、工廠的用電。不只看報表。</p>
+        <div class="m-btns" role="group" aria-label="切換步驟">
+          <button type="button" data-i="0" aria-pressed="true">看現場</button>
+          <button type="button" data-i="1" aria-pressed="false">整流程</button>
+          <button type="button" data-i="2" aria-pressed="false">訂指標</button>
+          <button type="button" data-i="3" aria-pressed="false">成計畫</button>
+        </div>
+        <div class="m-prog"><i></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 生活事蹟 -->
+<section class="sec story" id="story" data-nav="水果絲瓜">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-no">03 ／ 生活事蹟</div>
+      <div>
+        <h2 class="rise">一顆可以生吃的絲瓜</h2>
+        <p>離開量販經理的位子、回到雲林莿桐務農，是他最常被報導的一段路。</p>
+      </div>
+    </div>
+
+    <div class="story-top">
+      <div>
+        <p>回鄉之後，林孟寬先種玉女蕃茄，又種蘋果苦瓜，都因為氣候和雨水打了退堂鼓。他沒有停，改用幾種絲瓜混種、試種，最後找到方法：網室栽培、蜜蜂授粉、把種植距離拉大。</p>
+        <p>種出來的絲瓜圓短、像迷你版的小玉西瓜，掛在棚架上像一顆顆綠色小熱氣球。削皮就能生吃，久煮也不變黑。農場叫「小紅蕃農場」，由他和太太高若蘭一起打理，Logo 與瓜上的綁帶設計，出自女兒的創作。</p>
+        <ul class="facts">
+          <li>網室栽培</li><li>蜜蜂授粉</li><li>不噴藥</li><li>產銷履歷</li><li>濁水溪灌溉</li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <div class="ph"><img class="fade" src="images/holding-melons.webp" width="1000" height="667" loading="lazy" decoding="async" alt="雙手捧著兩顆繫著水果絲瓜綁帶的絲瓜"></div>
+        <figcaption>水果絲瓜與女兒設計的綁帶（農傳媒）</figcaption>
+      </figure>
+    </div>
+
+    <div class="quote">
+      <blockquote class="rise">很多人都說，吃過這顆絲瓜就回不去了。</blockquote>
+      <cite>林孟寬｜農傳媒〈餐桌上的產地〉2023-08</cite>
+    </div>
+
+    <div class="anecdote">
+      <div class="k">賣場盲測</div>
+      <div>
+        <p>第一次拿水果絲瓜去跟賣場報品，怎麼講對方都沒辦法體會。最後採購們決定盲測：把賣場裡的絲瓜全部生吃比較。「最後當然是我們勝出。」上市前，他用在大賣場當主管多年的經驗，決定主打中高價位市場，做出品牌區隔。</p>
+        <cite>出處：農傳媒〈餐桌上的產地〉2023-08</cite>
+      </div>
+    </div>
+
+    <ol class="tl">
+      <li>
+        <time datetime="2021-07-31">2021-07-31</time>
+        <h3>人間福報第一次報導水果絲瓜</h3>
+        <p>經過二年的調整、試種，雲林青農林孟寬種出可以生吃的絲瓜，報導並附上涼拌食譜。</p>
+      </li>
+      <li>
+        <time datetime="2021-12-17">2021-12-17</time>
+        <h3>登上三立《草地狀元》</h3>
+        <p>主持人黃西田到雲林莿桐找「絲瓜達人」，報導標題寫著「全台僅三人種植」。</p>
+      </li>
+      <li class="tl-photo">
+        <div class="pair">
+          <figure><div class="ph"><img class="fade" src="images/raw-tasting.webp" width="1000" height="667" loading="lazy" decoding="async" alt="切塊的水果絲瓜生吃，搭配一小碗蘸醬"></div><figcaption>生吃的水果絲瓜（農傳媒）</figcaption></figure>
+          <figure><div class="ph"><img class="fade" src="images/egg-stirfry.webp" width="1000" height="667" loading="lazy" decoding="async" alt="一碗絲瓜炒雞蛋，木湯匙舀起一口"></div><figcaption>林家的家常菜：絲瓜炒雞蛋（農傳媒）</figcaption></figure>
+        </div>
+      </li>
+      <li>
+        <time datetime="2022-04-01">2022-04-01</time>
+        <h3>人間福報再報：農產新星</h3>
+        <p>栽培團隊花 3～4 年混種研究，甜度達 11 度，單顆約 500 到 600 公克，久煮不黑。</p>
+      </li>
+      <li>
+        <time datetime="2023-08">2023-08</time>
+        <h3>農傳媒走進小紅蕃農場</h3>
+        <p>無農藥、具產銷履歷；當時全台種水果絲瓜的農友約三、四位。</p>
+      </li>
+    </ol>
+
+    <div class="quote small">
+      <blockquote class="rise">不只要會種，還需要規劃行銷。</blockquote>
+      <cite>林孟寬自詡為「農業界的星探」｜三立新聞網 2021-12-17</cite>
+    </div>
+  </div>
+</section>
+
+<!-- 7 媒體牆 -->
+<section class="sec" id="media" data-nav="媒體報導" style="padding-top:90px">
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>人間福報</span><span>三立新聞網</span><span>草地狀元</span><span>農傳媒</span>
+      <span>人間福報</span><span>三立新聞網</span><span>草地狀元</span><span>農傳媒</span>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-no">04 ／ 媒體報導</div>
+      <div>
+        <h2 class="rise">媒體眼中的林孟寬</h2>
+        <p>四則報導，最上面是精選，點卡片看原文。</p>
+      </div>
+    </div>
+
+    <a class="featured" href="https://www.agriharvest.tw/archives/107268/" target="_blank" rel="noopener">
+      <div class="ph"><img class="fade" src="images/media-agriharvest.webp" width="1000" height="667" loading="lazy" decoding="async" alt="林孟寬站在水果絲瓜棚架下，抬頭看著懸掛的絲瓜"></div>
+      <div class="tx">
+        <div class="meta">精選｜農傳媒｜2023-08｜網路媒體</div>
+        <h3>餐桌上的產地 饕客新體驗！生食絲瓜搶鮮嘗</h3>
+        <p>記者走進小紅蕃農場的網室，再到林家餐桌試吃：生食、絲瓜炒蛋，也聽他講賣場盲測與品牌定位。</p>
+        <span class="go">讀原文</span>
+      </div>
+    </a>
+
+    <div class="filters" role="group" aria-label="依類別篩選報導" id="filters"></div>
+
+    <div class="mwall" id="mwall">
+      <a class="mcard" data-cat="電視" href="https://star.setn.com/news/1040016" target="_blank" rel="noopener">
+        <div class="ph"><img class="fade" src="images/media-setn.webp" width="800" height="451" loading="lazy" decoding="async" alt="《草地狀元》主持人黃西田在瓜棚裡拿著兩顆水果絲瓜"></div>
+        <div class="tx"><div class="meta"><span>2021-12-17</span><span class="cat">電視</span></div>
+          <h3>全台僅三人種植！達人揭「熱氣球絲瓜」內幕</h3>
+          <p>《草地狀元》主持人黃西田到雲林莿桐，找絲瓜達人林孟寬一探究竟。</p><b class="src">三立新聞網・草地狀元</b></div>
+      </a>
+      <a class="mcard" data-cat="報紙" href="https://www.merit-times.com.tw/NewsPage.aspx?unid=774116" target="_blank" rel="noopener">
+        <div class="ph"><img class="fade" src="images/media-merit-2022.webp" width="800" height="800" loading="lazy" decoding="async" alt="水果絲瓜介紹圖卡：紋路似西瓜、身型圓短、手掌大小" style="object-position:50% 58%"></div>
+        <div class="tx"><div class="meta"><span>2022-04-01</span><span class="cat">報紙</span></div>
+          <h3>農產新星水果絲瓜 久煮不黑生吃也美味</h3>
+          <p>雲林莿桐青農林孟寬種出水果絲瓜，甜度達 11 度，怎麼煮都不會變黑。</p><b class="src">人間福報</b></div>
+      </a>
+      <a class="mcard" data-cat="報紙" href="https://www.merit-times.com.tw/NewsPage.aspx?unid=634096" target="_blank" rel="noopener">
+        <div class="ph"><img class="fade" src="images/media-merit-2021.webp" width="800" height="604" loading="lazy" decoding="async" alt="網室棚架上一顆顆懸垂的水果絲瓜"></div>
+        <div class="tx"><div class="meta"><span>2021-07-31</span><span class="cat">報紙</span></div>
+          <h3>【涼夏料理】水果絲瓜</h3>
+          <p>自經理職位轉職務農，經二年調整試種，終於種出可以生吃的絲瓜。</p><b class="src">人間福報</b></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 9 聯絡 -->
+<section class="sec contact" id="contact" data-nav="聯絡">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-no">05 ／ 聯絡與連結</div>
+      <div>
+        <h2 class="rise">想談節能、營運或創業，先聊聊你的現場</h2>
+        <p>企業節能與能源管理、農業生技營運、創業輔導與新零售，都可以直接聯絡。</p>
+      </div>
+    </div>
+    <div class="c-grid">
+      <div>
+        <ul class="c-list">
+          <li><a href="mailto:b89238s@gmail.com"><span class="k">Email</span><span class="v">b89238s@gmail.com</span></a></li>
+          <li><a href="tel:0936311057"><span class="k">電話</span><span class="v">0936-311-057</span></a></li>
+          <li><div><span class="k">公司</span><span class="v">沅泰科技有限公司<small>總經理 林孟寬</small></span></div></li>
+          <li><a href="https://www.owlting.com/market/items/19263" target="_blank" rel="noopener"><span class="k">農場</span><span class="v">小紅蕃農場・水果絲瓜<small>奧丁丁市集商店頁</small></span></a></li>
+        </ul>
+        <div class="c-cta">
+          <a class="btn primary" href="mailto:b89238s@gmail.com">寫信給林孟寬</a>
+          <a class="btn ghost" href="tel:0936311057">直接撥電話</a>
+        </div>
+      </div>
+      <div class="c-ph"><img class="fade" data-slot="IMG-007" src="images/img-007.webp" width="800" height="600" loading="lazy" decoding="async" alt="屋頂裝著太陽能板的溫室，一排排拱形棚架"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <ul>
+      <li>本網頁由 <a href="https://www.tava-ai.com/" target="_blank" rel="noopener">TAVA AI</a> 製作</li>
+      <li>出品人 <a href="https://www.bymyway.com/" target="_blank" rel="noopener">大樹教練</a></li>
+      <li>友善連結 <a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">榮樹下</a></li>
+      <li><a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a></li>
+    </ul>
+  </div>
+</footer>
+
+<nav class="dots" id="dots" aria-label="段落導覽"></nav>
+<button class="totop" id="totop" type="button">↑ 回到頂端</button>
+
+<script>
+(function(){
+  var RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* 頁首回頂 */
+  function toTop(e){ if(e) e.preventDefault(); window.scrollTo({top:0,behavior:RM?'instant':'smooth'});
+    setTimeout(function(){ if(window.scrollY>2) window.scrollTo({top:0,behavior:'instant'}); },700); }
+  document.getElementById('brandTop').addEventListener('click',toTop);
+  document.getElementById('totop').addEventListener('click',toTop);
+
+  /* ⑭ 圖片載入淡入（預設內容一直在，只是淡入） */
+  document.querySelectorAll('img.fade').forEach(function(im){
+    if(im.complete && im.naturalWidth) im.classList.add('loaded');
+    else { im.addEventListener('load',function(){im.classList.add('loaded')}); im.addEventListener('error',function(){im.classList.add('loaded')}); }
+  });
+  setTimeout(function(){document.querySelectorAll('img.fade').forEach(function(i){i.classList.add('loaded')})},2500);
+
+  /* ⑨ 滾輪數字 */
+  document.querySelectorAll('.stat').forEach(function(el){
+    var s=el.dataset.n; el.setAttribute('aria-hidden','true');
+    var sr=document.createElement('span'); sr.className='sr-only'; sr.textContent=s; el.after(sr);
+    s.split('').forEach(function(d,pos){
+      var w=document.createElement('span'); w.className='stat-digit';
+      var r=document.createElement('span'); r.className='stat-reel'; r.style.setProperty('--end',20+(+d)); r.style.setProperty('--pos',pos);
+      for(var k=0;k<30;k++){ var c=document.createElement('span'); c.textContent=k%10; r.appendChild(c); }
+      w.appendChild(r); el.appendChild(w);
+    });
+  });
+  if(!RM && 'IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ var el=e.target; so.unobserve(el);
+      el.dataset.motion='ready'; requestAnimationFrame(function(){requestAnimationFrame(function(){el.dataset.motion='running'})}); } }); },{threshold:.25});
+    document.querySelectorAll('.stat').forEach(function(el){so.observe(el)});
+  }
+
+  /* ⑪ 文字升起 */
+  var rises=document.querySelectorAll('.rise');
+  if(!RM && 'IntersectionObserver' in window){ var ro=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); ro.unobserve(e.target);} }); },{threshold:0,rootMargin:'0px 0px -8% 0px'});
+    rises.forEach(function(r){ if(r.getBoundingClientRect().top>innerHeight) ro.observe(r); }); }
+
+  /* ⑩ 跑馬燈 */
+  var mq=document.querySelector('.marquee');
+  if(!RM && 'IntersectionObserver' in window){ new IntersectionObserver(function(es){ es.forEach(function(e){ mq.classList.toggle('run',e.isIntersecting); }); }).observe(mq); }
+
+  /* ⑱ 四步工作法 */
+  var steps=[
+    ['STEP 01','看現場','到第一線看真實狀況：賣場的動線、瓜棚的日照、工廠的用電。不只看報表。'],
+    ['STEP 02','整流程','把現場需求整理成清楚、可以照著走的流程，大潤發的 SOP 就是這樣寫出來的。'],
+    ['STEP 03','訂指標','流程要有數字：能量測、能追蹤、能檢討。絲瓜看甜度與產量，工廠看用電與熱能。'],
+    ['STEP 04','成計畫','把流程與指標落成專案計畫，照表執行，讓老闆看得到成效。']];
+  var method=document.getElementById('method'), paths=method.querySelectorAll('path'), mbtn=method.querySelectorAll('.m-btns button'), prog=method.querySelector('.m-prog i');
+  var cur=0, timer=null, visible=false, manual=false;
+  function show(i){ cur=i; document.getElementById('mK').textContent=steps[i][0]; document.getElementById('mT').textContent=steps[i][1]; document.getElementById('mD').textContent=steps[i][2];
+    paths.forEach(function(p){p.classList.toggle('on',+p.dataset.i===i)}); mbtn.forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.i===i)});
+    prog.style.animation='none'; void prog.offsetWidth; prog.style.animation=''; }
+  function stopAuto(){ manual=true; clearInterval(timer); timer=null; method.classList.add('manual'); }
+  function startAuto(){ if(manual||RM||timer) return; timer=setInterval(function(){show((cur+1)%4)},4000); }
+  show(0);
+  if(RM) method.classList.add('manual');
+  paths.forEach(function(p){ p.addEventListener('click',function(){stopAuto();show(+p.dataset.i)});
+    p.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){e.preventDefault();stopAuto();show(+p.dataset.i);} });
+    if(matchMedia('(hover:hover)').matches) p.addEventListener('mouseenter',function(){stopAuto();show(+p.dataset.i)}); });
+  mbtn.forEach(function(b){ b.addEventListener('click',function(){stopAuto();show(+b.dataset.i)}); });
+  if('IntersectionObserver' in window) new IntersectionObserver(function(es){ es.forEach(function(e){ visible=e.isIntersecting; if(visible) startAuto(); else {clearInterval(timer);timer=null;} }); },{threshold:.3}).observe(method);
+
+  /* ⑯ 媒體篩選，記在網址 */
+  var cards=[].slice.call(document.querySelectorAll('.mcard')), fbox=document.getElementById('filters'), counts={};
+  cards.forEach(function(c){ counts[c.dataset.cat]=(counts[c.dataset.cat]||0)+1; });
+  var tags=Object.keys(counts).sort(function(a,b){return counts[b]-counts[a]}).slice(0,12);
+  function mk(label,val){ var b=document.createElement('button'); b.type='button'; b.textContent=label; b.dataset.tag=val; b.setAttribute('aria-pressed','false'); b.addEventListener('click',function(){apply(val,true)}); fbox.appendChild(b); }
+  mk('全部（'+cards.length+'）','');
+  tags.forEach(function(t){ mk(t.slice(0,15)+'（'+counts[t]+'）',t); });
+  var sh=document.createElement('button'); sh.type='button'; sh.className='share'; sh.textContent='分享這個篩選'; fbox.appendChild(sh);
+  var msg=document.createElement('span'); msg.className='share-msg'; msg.setAttribute('aria-live','polite'); fbox.appendChild(msg);
+  function apply(t,write){ if(t && !counts[t]) t='';
+    cards.forEach(function(c){ c.hidden = !!t && c.dataset.cat!==t; });
+    fbox.querySelectorAll('button[data-tag]').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.tag===t); });
+    if(write) history.replaceState(null,'',t? '#tag='+encodeURIComponent(t) : location.pathname+location.search); }
+  function fromHash(){ var m=location.hash.match(/^#tag=(.+)$/); apply(m?decodeURIComponent(m[1]):'',false); }
+  fromHash(); addEventListener('hashchange',fromHash);
+  sh.addEventListener('click',function(){ var url=location.href, data={title:document.title,url:url};
+    if(navigator.share && (!navigator.canShare || navigator.canShare(data))){ navigator.share(data).catch(function(e){ if(e.name!=='AbortError') copy(url); }); }
+    else copy(url); });
+  function copy(u){ if(navigator.clipboard) navigator.clipboard.writeText(u).then(function(){msg.textContent='連結已複製';setTimeout(function(){msg.textContent=''},1600)},function(){msg.textContent=u}); else msg.textContent=u; }
+
+  /* ⑲ 段落圓點導覽＋回到頂端 */
+  var secs=[].slice.call(document.querySelectorAll('main section[data-nav]')), dots=document.getElementById('dots'), bar=document.querySelector('.bar');
+  var pick=secs.length>6? secs.filter(function(_,i){return i%Math.ceil(secs.length/6)===0}) : secs;
+  pick.forEach(function(s){ var a=document.createElement('a'); a.href='#'; a.setAttribute('aria-label',s.dataset.nav); var sp=document.createElement('span'); sp.textContent=s.dataset.nav; a.appendChild(sp);
+    a.addEventListener('click',function(e){ e.preventDefault(); var y=s.getBoundingClientRect().top+scrollY-bar.offsetHeight; scrollTo({top:Math.max(0,y),behavior:RM?'instant':'smooth'}); }); dots.appendChild(a); });
+  var tt=document.getElementById('totop');
+  function onScroll(){ var on=0; pick.forEach(function(s,i){ if(s.getBoundingClientRect().top < innerHeight*.35) on=i; });
+    [].forEach.call(dots.children,function(d,i){ d.classList.toggle('on',i===on); }); tt.classList.toggle('show',scrollY>500); }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+  /* ㉑ 中文標題不留孤字 */
+  document.querySelectorAll('main h1,main h2,main h3,main h4,main p,main li,main blockquote').forEach(function(el){
+    if(el.closest('button,nav,.btns,.filters')) return;
+    var d=getComputedStyle(el).display; if(d==='flex'||d==='grid') return;
+    var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,null), last=null, n;
+    while(n=w.nextNode()){ if(n.nodeValue.trim()) last=n; }
+    if(!last || el.textContent.trim().length<8) return;
+    var t=last.nodeValue.replace(/\s+$/,''); if(t.length<6) return;
+    var take=/[，。！？、；：」）]$/.test(t)?5:4, tail=t.slice(-take);
+    if(/\s/.test(tail) || (tail.match(/[一-鿿]/g)||[]).length<2) return;
+    var cut=last.splitText(t.length-take); var sp=document.createElement('span'); sp.style.whiteSpace='nowrap'; cut.parentNode.insertBefore(sp,cut); sp.appendChild(cut);
+  });
+})();
+</script>
+</body>
+</html>
